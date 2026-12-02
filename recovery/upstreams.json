@@ -3,19 +3,28 @@
     "path": "sources/metal2vulkan",
     "repository": "https://github.com/steelbrain/metal2vulkan",
     "commit": "219f01365dc4c8eb346816c405b5b17403793764",
-    "tree": "3fc5ded941b231cadabae9a883370c13c685db80"
+    "tree": "3fc5ded941b231cadabae9a883370c13c685db80",
+    "source_archive": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/public-dependencies-20261202/metal2vulkan-219f01365dc4.tar.zst",
+    "source_archive_sha256": "904ca7a46c17607611ae7bd0791b99e8e1cfc6c1e5831722c1d0e2af8ecc25df",
+    "source_archive_bytes": 55848871
   },
   {
     "path": "sources/Adreno740",
     "repository": "https://github.com/UniXNU/Adreno740",
     "commit": "5c8c1453c67d6ef6b10ec43ab1f8fc570a2f33e1",
-    "tree": "837072ed88de38e76686d8b015b20414dda85f56"
+    "tree": "837072ed88de38e76686d8b015b20414dda85f56",
+    "source_archive": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/public-dependencies-20261202/Adreno740-5c8c1453c67d.tar.zst",
+    "source_archive_sha256": "ad5af7093bc4b3c0e8456d8a63e2eed91d00aca5b427d8047d11923cf32f2b12",
+    "source_archive_bytes": 160633
   },
   {
     "path": "sources/AdrenoMetal",
     "repository": "https://github.com/UniXNU/AdrenoMetal",
     "commit": "ce5e19e33e05e1873d38d818e23cabfe0ac708c3",
-    "tree": "b07e0cad19ae1f96d82e2d2d85c98b26249f1d4b"
+    "tree": "b07e0cad19ae1f96d82e2d2d85c98b26249f1d4b",
+    "source_archive": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/public-dependencies-20261202/AdrenoMetal-ce5e19e33e05.tar.zst",
+    "source_archive_sha256": "9be750335af212bde92810ba8be404ac449dc1abc6b6ff336933c8cda58c843b",
+    "source_archive_bytes": 253599
   },
   {
     "path": "sources/xnu-8796.141.3",
@@ -39,7 +48,10 @@
     "path": "sources/hakios/xnu-deps/libdispatch",
     "repository": "https://github.com/apple-oss-distributions/libdispatch",
     "commit": "a641558f447659d90ad002ef0ee6f0212273fbfc",
-    "tree": "2ca399055b2a2808c1a04b69a330b1de5b558c57"
+    "tree": "2ca399055b2a2808c1a04b69a330b1de5b558c57",
+    "source_archive": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/public-dependencies-20261202/libdispatch-a641558f4476.tar.zst",
+    "source_archive_sha256": "27714e7bd15606b9d143ca309c2fabbae9961bb526ae8caaebdc166f6dffa5ea",
+    "source_archive_bytes": 580012
   },
   {
     "path": "sources/hakios/xnu-deps/libpthread",
@@ -57,12 +69,18 @@
     "path": "sources/hakios/xnu-deps/tcsh",
     "repository": "https://github.com/tcsh-org/tcsh",
     "commit": "b7db07931546178c4cb2542b5fc850c483628ed5",
-    "tree": "63c47b9385daa1108536df121f76f67a97391768"
+    "tree": "63c47b9385daa1108536df121f76f67a97391768",
+    "source_archive": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/public-dependencies-20261202/tcsh-b7db07931546.tar.zst",
+    "source_archive_sha256": "464e53b426403299f2fa0901cfdb8474720c0908a5e887ffc10c7334fe4c3cb6",
+    "source_archive_bytes": 903433
   },
   {
     "path": "sources/hakios/xnu-deps/unifdef",
     "repository": "https://github.com/fanf2/unifdef",
     "commit": "08d12cd3059fe072929ea001ad9833f5487fd355",
-    "tree": "bbcd119e51226f328b4b875ce445d92d2f15eede"
+    "tree": "bbcd119e51226f328b4b875ce445d92d2f15eede",
+    "source_archive": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/public-dependencies-20261202/unifdef-08d12cd3059f.tar.zst",
+    "source_archive_sha256": "a57ed515576a3eb104dc180abb79570f09cb1f3439872325e834cb7b190e70bc",
+    "source_archive_bytes": 41498
   }
 ]
