@@ -1,0 +1,72 @@
+[
+  {
+    "group": "bison",
+    "file": "bison-upstream-files.tar.zst",
+    "source": "https://ftp.gnu.org/gnu/bison/bison-3.8.2.tar.xz",
+    "bytes": 2263663,
+    "sha256": "8fa5ee984a463556e9475dcb4f1c679f221e8a0c6fe9696f6ca32d3375ba34c3",
+    "upstream_files": 1068,
+    "license_files": 3,
+    "download": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/upstream-files-20261202/bison-upstream-files.tar.zst"
+  },
+  {
+    "group": "glslang",
+    "file": "glslang-upstream-files.tar.zst",
+    "source": "https://codeload.github.com/KhronosGroup/glslang/tar.gz/refs/tags/15.1.0",
+    "bytes": 1240224,
+    "sha256": "23f774aaa3d65a36a2c4b5f45a93a9e83db34016312932096d2aee5d9f5a7e3b",
+    "upstream_files": 1392,
+    "license_files": 2,
+    "download": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/upstream-files-20261202/glslang-upstream-files.tar.zst"
+  },
+  {
+    "group": "llvmlite",
+    "file": "llvmlite-upstream-files.tar.zst",
+    "source": "https://files.pythonhosted.org/packages/cc/61/58c70aa0808a8cba825a7d98cc65bef4801b99328fba80837bfcb5fc767f/llvmlite-0.43.0-cp39-cp39-macosx_11_0_arm64.whl",
+    "bytes": 25475852,
+    "sha256": "4839c6101f1cb1f7b2b8492eaabf5ffa2f384d83bacc0a6365b88aa86de8c036",
+    "upstream_files": 42,
+    "license_files": 2,
+    "download": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/upstream-files-20261202/llvmlite-upstream-files.tar.zst"
+  },
+  {
+    "group": "mesa",
+    "file": "mesa-upstream-files.tar.zst",
+    "source": "https://archive.mesa3d.org/mesa-25.0.7.tar.xz",
+    "bytes": 28351850,
+    "sha256": "a94a20c04756add4d4cb6449dfdedd55694fe38a6e3f0c5f546b4d8483449ae6",
+    "upstream_files": 9813,
+    "license_files": 6,
+    "download": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/upstream-files-20261202/mesa-upstream-files.tar.zst"
+  },
+  {
+    "group": "metal2vulkan",
+    "file": "metal2vulkan-upstream-files.tar.zst",
+    "source": "https://codeload.github.com/steelbrain/metal2vulkan/tar.gz/720ef1ce9ae2a2068999a8675717418b9416283e",
+    "bytes": 13964705,
+    "sha256": "f9516ba0eb3f9d8e3bc678b4587c1af98bd93c1ca5beb3b79555ac6a10de102b",
+    "upstream_files": 4063,
+    "license_files": 16,
+    "download": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/upstream-files-20261202/metal2vulkan-upstream-files.tar.zst"
+  },
+  {
+    "group": "xnu-8796.121.2",
+    "file": "xnu-8796.121.2-upstream-files.tar.zst",
+    "source": "https://codeload.github.com/apple-oss-distributions/xnu/tar.gz/c54f35ca767986246321eb901baf8f5ff7923f6a",
+    "bytes": 11399163,
+    "sha256": "d2eafbf61ed23811d71861377e0ac7b9823c572a2a4bfbc9b218e6caa2f18a6e",
+    "upstream_files": 3454,
+    "license_files": 12,
+    "download": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/upstream-files-20261202/xnu-8796.121.2-upstream-files.tar.zst"
+  },
+  {
+    "group": "xnu-8796.141.3",
+    "file": "xnu-8796.141.3-upstream-files.tar.zst",
+    "source": "https://codeload.github.com/apple-oss-distributions/xnu/tar.gz/1b191cb58250d0705d8a51287127505aa4bc0789",
+    "bytes": 11409154,
+    "sha256": "4cd094f29871ab8e3789e5a60bd08b3087c03d18a03bb812592df9eb71cc8a1e",
+    "upstream_files": 3454,
+    "license_files": 12,
+    "download": "https://github.com/jin-wind/ios-workspace-20261202/releases/download/upstream-files-20261202/xnu-8796.141.3-upstream-files.tar.zst"
+  }
+]

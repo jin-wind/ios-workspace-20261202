@@ -9,3 +9,7 @@
 [上游版本](recovery/upstreams.json) 記錄公開相依專案嘅 Git 倉庫、commit 同 tree。要取得相同版本，可以複製該倉庫並切換到指定 commit。
 
 六個公開相依專案亦有保留上游授權聲明嘅原始碼封存。每個封存嘅下載網址同 SHA-256 都列喺上游版本清單。[下載原始碼封存](https://github.com/jin-wind/ios-workspace-20261202/releases/tag/public-dependencies-20261202)
+
+## 工作目錄用到嘅公開上游檔案
+
+XNU 兩個版本、Mesa、glslang、GNU Bison、llvmlite 同 metal2vulkan 嘅公開檔案分開封存，保留上游授權。每個封存嘅原始來源、檔案數、下載連結同 SHA-256 都列喺[封存清單](recovery/upstream-files.json)。
