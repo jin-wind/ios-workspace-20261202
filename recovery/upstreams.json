@@ -1,0 +1,68 @@
+[
+  {
+    "path": "sources/metal2vulkan",
+    "repository": "https://github.com/steelbrain/metal2vulkan",
+    "commit": "219f01365dc4c8eb346816c405b5b17403793764",
+    "tree": "3fc5ded941b231cadabae9a883370c13c685db80"
+  },
+  {
+    "path": "sources/Adreno740",
+    "repository": "https://github.com/UniXNU/Adreno740",
+    "commit": "5c8c1453c67d6ef6b10ec43ab1f8fc570a2f33e1",
+    "tree": "837072ed88de38e76686d8b015b20414dda85f56"
+  },
+  {
+    "path": "sources/AdrenoMetal",
+    "repository": "https://github.com/UniXNU/AdrenoMetal",
+    "commit": "ce5e19e33e05e1873d38d818e23cabfe0ac708c3",
+    "tree": "b07e0cad19ae1f96d82e2d2d85c98b26249f1d4b"
+  },
+  {
+    "path": "sources/xnu-8796.141.3",
+    "repository": "https://github.com/apple-oss-distributions/xnu",
+    "commit": "1b191cb58250d0705d8a51287127505aa4bc0789",
+    "tree": "5c0fc728332a322c2fb8fde61dfc6152a34c9ad6"
+  },
+  {
+    "path": ".tools/dtc-src",
+    "repository": "https://github.com/dgibson/dtc",
+    "commit": "2d10aa2afe35527728db30b35ec491ecb6959e5c",
+    "tree": "f9d2399512d14b80b7d0107f079c98d214b3c8c1"
+  },
+  {
+    "path": ".tools/android-simg2img",
+    "repository": "https://github.com/anestisb/android-simg2img",
+    "commit": "a6fcc0f1c61b2aa5b55516829cd7d13dbfbacb91",
+    "tree": "161970505e9f96eeb6dea89b7d0f3ac0c4ca6334"
+  },
+  {
+    "path": "sources/hakios/xnu-deps/libdispatch",
+    "repository": "https://github.com/apple-oss-distributions/libdispatch",
+    "commit": "a641558f447659d90ad002ef0ee6f0212273fbfc",
+    "tree": "2ca399055b2a2808c1a04b69a330b1de5b558c57"
+  },
+  {
+    "path": "sources/hakios/xnu-deps/libpthread",
+    "repository": "https://github.com/apple-oss-distributions/libpthread",
+    "commit": "a6c70ca0e544347a0377babf748f831577ec24f9",
+    "tree": "2c6e562ba916bb888250c21f1333dd6f7983f6c6"
+  },
+  {
+    "path": "sources/hakios/xnu-deps/AvailabilityVersions",
+    "repository": "https://github.com/apple-oss-distributions/AvailabilityVersions",
+    "commit": "5d9baee345b3bc72b26c71adc65f94f2d5e9ced2",
+    "tree": "9cf19a0c41c4e69ce0346d9877a84661ce198d89"
+  },
+  {
+    "path": "sources/hakios/xnu-deps/tcsh",
+    "repository": "https://github.com/tcsh-org/tcsh",
+    "commit": "b7db07931546178c4cb2542b5fc850c483628ed5",
+    "tree": "63c47b9385daa1108536df121f76f67a97391768"
+  },
+  {
+    "path": "sources/hakios/xnu-deps/unifdef",
+    "repository": "https://github.com/fanf2/unifdef",
+    "commit": "08d12cd3059fe072929ea001ad9833f5487fd355",
+    "tree": "bbcd119e51226f328b4b875ce445d92d2f15eede"
+  }
+]

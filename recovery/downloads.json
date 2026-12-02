@@ -1,0 +1,81 @@
+{
+  "checked_on": "2026-12-02",
+  "files": [
+    {
+      "path": "firmware/ziyi/ziyi_global_images_OS3.0.5.0.VLLMIXM_20260920.0000.00_15.0_global_1a83c9107c.tgz",
+      "bytes": 7404376476,
+      "sha256": "7dd674854e6285ae6ccf5c21e3f45d22cbd3e5e34174fa76cadd7eb16565eab7",
+      "url": "https://cdnorg.d.miui.com/OS3.0.5.0.VLLMIXM/ziyi_global_images_OS3.0.5.0.VLLMIXM_20260920.0000.00_15.0_global_1a83c9107c.tgz"
+    },
+    {
+      "path": "sources/hakios/sysimage/rootfs.dmg",
+      "bytes": 4728546953,
+      "sha256": "64354ba3475d3c34d6fc531f75585a7b24af0fdb7a3a8a2bdf95c7f351a3f290",
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85130/6AB0D10A-8AF9-4F6C-8CF5-A1B315CABE88/iPhone10,3,iPhone10,6_16.5_20F66_Restore.ipsw",
+      "archive_member": "096-04088-077.dmg",
+      "member_crc32": "028fc181"
+    },
+    {
+      "path": "sources/hakios/sysimage/cryptex-os.dmg",
+      "bytes": 2726297600,
+      "sha256": "2279bf443856fcb6a3f00b1fa06a32ba02a66fdf6ab6b12019462c7498aafdd3",
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85130/6AB0D10A-8AF9-4F6C-8CF5-A1B315CABE88/iPhone10,3,iPhone10,6_16.5_20F66_Restore.ipsw",
+      "archive_member": "096-04666-078.dmg",
+      "member_crc32": "1ddd2ad5"
+    },
+    {
+      "path": "artifacts/ziyi-hakios/metal/deps/metal2vulkan-720ef1c.tar.gz",
+      "bytes": 272314787,
+      "sha256": "6232a3df14ba9a666742fe6fde8cf8b4967eb2d438e6b7244659b23cb0fd80a1",
+      "url": "https://codeload.github.com/steelbrain/metal2vulkan/tar.gz/720ef1ce9ae2a2068999a8675717418b9416283e"
+    },
+    {
+      "path": "artifacts/ziyi-hakios/wifi/ath11k/freebsd-15.1-src.txz",
+      "bytes": 253039000,
+      "sha256": "cf5762da53fd52e1eaf0f9ceee9bf58cbe314c821031d0d9ffa76823185a89e1",
+      "url": "https://download.freebsd.org/releases/amd64/15.1-RELEASE/src.txz",
+      "checksum_url": "https://download.freebsd.org/releases/amd64/15.1-RELEASE/MANIFEST"
+    },
+    {
+      "path": "artifacts/ziyi-hakios/wifi/ath11k/linux-7.0.14.tar.xz",
+      "bytes": 157262664,
+      "sha256": "de9999b784d2293f00d39c62d8f92a08ab8a54bc4e80ffd250a0c09cb07a0f98",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.0.14.tar.xz",
+      "checksum_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc"
+    },
+    {
+      "path": "sources/hakios/xnu-deps/build/mesa/mesa-25.0.7.tar.xz",
+      "bytes": 46849080,
+      "sha256": "592272df3cf01e85e7db300c449df5061092574d099da275d19e97ef0510f8a6",
+      "url": "https://archive.mesa3d.org/mesa-25.0.7.tar.xz",
+      "checksum_url": "https://docs.mesa3d.org/relnotes/25.0.7.html"
+    },
+    {
+      "path": ".tools/llvmlite/llvmlite-0.43.0-cp39-cp39-macosx_11_0_arm64.whl",
+      "bytes": 28793145,
+      "sha256": "18e9953c748b105668487b7c81a3e97b046d8abf95c4ddc0cd3c94f4e4651ae8",
+      "url": "https://files.pythonhosted.org/packages/cc/61/58c70aa0808a8cba825a7d98cc65bef4801b99328fba80837bfcb5fc767f/llvmlite-0.43.0-cp39-cp39-macosx_11_0_arm64.whl",
+      "checksum_url": "https://pypi.org/pypi/llvmlite/0.43.0/json"
+    },
+    {
+      "path": "sources/hakios/sysimage/cryptex-app.dmg",
+      "bytes": 10485760,
+      "sha256": "6b9d1f09e9b181cd4524df4cebe33be33000cb14bfd06ab4deb50590507a04e5",
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85130/6AB0D10A-8AF9-4F6C-8CF5-A1B315CABE88/iPhone10,3,iPhone10,6_16.5_20F66_Restore.ipsw",
+      "archive_member": "096-03536-083.dmg",
+      "member_crc32": "27c0c027"
+    },
+    {
+      "path": "artifacts/ziyi-hakios/metal/deps/glslang-15.1.0.tar.gz",
+      "bytes": 3915238,
+      "sha256": "4bdcd8cdb330313f0d4deed7be527b0ac1c115ff272e492853a6e98add61b4bc",
+      "url": "https://codeload.github.com/KhronosGroup/glslang/tar.gz/refs/tags/15.1.0"
+    },
+    {
+      "path": "artifacts/ziyi-hakios/metal/deps/bison-3.8.2.tar.xz",
+      "bytes": 2817324,
+      "sha256": "9bba0214ccf7f1079c5d59210045227bcf619519840ebfa80cd3849cff5a5bf2",
+      "url": "https://ftp.gnu.org/gnu/bison/bison-3.8.2.tar.xz"
+    }
+  ]
+}
